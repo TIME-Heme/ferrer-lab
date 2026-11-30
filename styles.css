@@ -1,5 +1,5 @@
 :root {
-  /* Institutional accents sampled from the IJC mark and inspired by SJD's red. */
+  /* Institutional accents sampled from the institute marks and inspired by SJD's red. */
   --ijc-teal: #00bfd6;
   --ijc-green: #6cc04a;
   --sjd-red: #c52e47;
@@ -29,7 +29,7 @@
   --text-small: .875rem;
   --text-body: 1rem;
   --text-lead: 1.125rem;
-  --text-hero: clamp(2.45rem, 5vw, 4.65rem);
+  --text-hero: clamp(2.2rem, 4.1vw, 3.5rem);
   --text-section: clamp(2rem, 4vw, 3.2rem);
   --text-subhead: 1.2rem;
   --text-feature: 2.3rem;
@@ -57,8 +57,12 @@
   --border: 1px;
   --accent-width: 3px;
   --radius: .35rem;
-  --logo-ijc: 9rem;
-  --logo-sjd: 10rem;
+  --logo-ijc: 8.5rem;
+  --logo-sjd: 9rem;
+  --logo-time: clamp(6.75rem, 10vw, 8.5rem);
+  --logo-time-mobile: 6.75rem;
+  --award-logo-width: 10rem;
+  --award-logo-height: 3.5rem;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -75,6 +79,9 @@ h1, h2 { font-family: var(--font-display); font-weight: normal; line-height: var
 h2 { font-size: var(--text-section); margin-bottom: var(--space-md); }
 h3 { font-size: var(--text-subhead); line-height: 1.3; }
 h3 + p { margin-top: var(--space-sm); }
+p { text-align: justify; }
+.eyebrow, .award-funder, .award-meta, .research-reference,
+.people-grid p, .alumni p, .publications p, .contact p, .site-footer p { text-align: left; }
 a { color: var(--burgundy); text-underline-offset: .19em; }
 a:hover { text-decoration-thickness: 2px; }
 a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
@@ -88,9 +95,31 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 .skip-link { position: absolute; z-index: 1; top: var(--space-sm); left: var(--space-sm); padding: var(--space-sm); background: var(--paper); transform: translateY(-200%); }
 .skip-link:focus { transform: none; }
 
-.masthead, .institutions, .navigation, .site-footer, .links { display: flex; align-items: center; flex-wrap: wrap; }
-.masthead { justify-content: space-between; gap: var(--space-md); padding-block: var(--space-md); border-bottom: var(--border) solid var(--line); }
-.lab-mark { color: var(--ink); font-family: var(--font-display); font-size: var(--text-feature); text-decoration: none; line-height: 1; }
+.institutions, .navigation, .site-footer, .links { display: flex; align-items: center; flex-wrap: wrap; }
+.masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-lg);
+  padding-block: var(--space-lg);
+  border-bottom: var(--border) solid var(--line);
+}
+.masthead .institutions { justify-content: flex-end; flex: 0 1 auto; }
+.lab-mark {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex: 1 1 34rem;
+  max-width: 39rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.lab-name { display: grid; gap: .2rem; }
+.lab-name-title { font: 700 2rem / 1.08 var(--font-body); letter-spacing: -.035em; }
+.lab-name-full { max-width: 26rem; color: var(--muted); font-size: .8rem; line-height: 1.4; }
+/* Frame only the atlas point cloud in the masthead. */
+.time-mark { position: relative; display: block; flex: 0 0 var(--logo-time); width: var(--logo-time); aspect-ratio: 1082 / 600; overflow: hidden; }
+.time-mark img { position: absolute; display: block; width: 110.91%; max-width: none; height: auto; inset: -9.17% auto auto -6.84%; }
 .institutions { gap: var(--space-lg); }
 .institutions img { display: block; height: auto; }
 .institutions a:first-child img { width: var(--logo-ijc); }
@@ -99,7 +128,7 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 .navigation a { color: var(--ink); font-size: var(--text-small); font-weight: var(--weight-bold); text-decoration: none; }
 .navigation a:hover { text-decoration: underline; }
 
-/* The opening pairs a short lab introduction with the TIME single-cell atlas. */
+/* The opening pairs a short lab introduction with the lab’s research focus. */
 .hero { background: var(--paper); }
 .hero-grid {
   display: grid;
@@ -110,12 +139,14 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 }
 .eyebrow { font-size: var(--text-small); font-weight: var(--weight-bold); letter-spacing: var(--tracking-label); text-transform: uppercase; }
 .hero .eyebrow { color: var(--burgundy); }
-h1 { font-size: var(--text-hero); margin-top: var(--space-md); }
-h1 em { display: block; color: var(--burgundy); }
-.hero-summary, .hero-affiliation { max-width: 37rem; margin-top: var(--space-md); color: var(--muted); }
-.hero-summary { font-size: var(--text-lead); }
+h1 { font-size: var(--text-hero); margin-top: var(--space-md); text-wrap: balance; }
+.hero-acronym { color: var(--burgundy); }
+h1 em { color: var(--burgundy); }
+.hero-affiliation { max-width: 37rem; margin-top: var(--space-md); color: var(--muted); }
 
-.hero-art { display: block; width: 100%; height: auto; }
+.hero-focus { border-inline-start: 2px solid var(--line); padding-inline-start: var(--space-lg); }
+.hero-focus h2 { margin-bottom: var(--space-md); }
+.hero-focus p { color: var(--muted); font-size: var(--text-lead); }
 .section-art { display: block; width: 100%; height: auto; }
 .art-wash { fill: var(--blush); }
 .art-lilac { fill: var(--lavender); }
@@ -214,12 +245,19 @@ h1 em { display: block; color: var(--burgundy); }
 .site-footer { justify-content: space-between; gap: var(--space-sm); padding-block: var(--space-md); color: var(--muted); font-size: var(--text-small); }
 
 @media (max-width: 54rem) {
+  .masthead { flex-direction: column; justify-content: center; gap: var(--space-md); }
+  .lab-mark { flex: 0 1 auto; }
+  .masthead .institutions { justify-content: center; }
   .hero-grid { grid-template-columns: 1fr; gap: var(--space-lg); }
-  .hero-art { max-width: 42rem; justify-self: center; }
   .research-grid, .people-grid { gap: var(--space-md); }
 }
 
 @media (max-width: 42rem) {
+  .masthead { gap: var(--space-sm); padding-block: var(--space-md); }
+  .lab-mark { width: 100%; max-width: 30rem; gap: var(--space-sm); }
+  .time-mark { width: var(--logo-time-mobile); }
+  .lab-name-title { font-size: 1.65rem; }
+  .lab-name-full { font-size: .72rem; }
   .research-grid, .people-grid, .contact-grid { grid-template-columns: 1fr; }
   .pi { grid-template-columns: 1fr; }
   .institution-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -232,22 +270,63 @@ h1 em { display: block; color: var(--burgundy); }
 }
 
 .research-lines { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.research-methods {
+.research-lines p + p { margin-top: var(--space-sm); }
+.research-lines .research-reference { font-size: var(--text-small); margin-top: var(--space-md); }
+.project-grid {
   display: grid;
-  grid-template-columns: minmax(0, var(--research-art-size)) minmax(0, 1fr);
-  align-items: center;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-lg);
-  padding: var(--space-md);
   margin-top: var(--space-lg);
-  background: var(--surface);
 }
-.funding-note {
-  margin-top: var(--space-xl);
-  max-width: 42rem;
-  border-top: var(--border) solid var(--line);
-  padding-top: var(--space-md);
+.project-grid article {
+  display: grid;
+  grid-template-rows: minmax(3.4rem, auto) 1fr;
+  align-content: start;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+  border: var(--border) solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
 }
-.funding-note p + p, .pi h3 ~ p + p { margin-top: var(--space-sm); }
+.project-grid h3, .project-grid p { margin: 0; }
+.project-grid p { color: var(--muted); }
+.project-collaboration { max-width: var(--reading-width); margin-top: var(--space-lg); color: var(--muted); }
+.award-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+  padding: 0;
+  margin-top: var(--space-lg);
+  list-style: none;
+}
+.award-grid li {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: var(--space-xs);
+  padding: var(--space-md);
+  border: var(--border) solid var(--line);
+  border-radius: var(--radius);
+}
+.award-grid img {
+  display: block;
+  width: var(--award-logo-width);
+  max-width: 100%;
+  height: var(--award-logo-height);
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: var(--space-sm);
+}
+.award-grid .award-logo-reversed {
+  object-position: center;
+  padding: var(--space-xs);
+  background: var(--burgundy-dark);
+}
+.award-grid h3 + p { margin-top: 0; }
+.award-funder, .award-meta, .award-grid a { font-size: var(--text-small); }
+.award-funder { color: var(--burgundy); font-weight: var(--weight-bold); }
+.award-meta { color: var(--muted); }
+.pi h3 ~ p + p { margin-top: var(--space-sm); }
 .pi { align-items: start; }
 .pi h3 ~ p { max-width: 44rem; }
 .institution-grid li {
@@ -259,7 +338,10 @@ h1 em { display: block; color: var(--burgundy); }
 }
 .institution-grid a { padding: 0; min-height: 0; }
 
+@media (max-width: 54rem) {
+  .award-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 42rem) {
-  .research-lines, .research-methods { grid-template-columns: minmax(0, 1fr); }
-  .research-methods .section-art { max-width: var(--research-art-size); }
+  .research-lines, .project-grid, .award-grid { grid-template-columns: minmax(0, 1fr); }
 }

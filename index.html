@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The Ferrer Lab studies immunology and epigenetics in blood cancers as part of the Pediatric Hematological Malignancies program in Barcelona.">
+  <meta name="description" content="The Ferrer Lab studies immunology and epigenetics in blood cancers as part of the Pediatric Hematologic Malignancies Research Program in Barcelona.">
   <title>Ferrer Lab | Translational Immunology and Epigenetics</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -11,15 +11,24 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap masthead">
-      <a class="lab-mark" href="#top">Ferrer Lab</a>
+      <a class="lab-mark" href="#top" aria-label="Ferrer Lab home">
+        <span class="time-mark">
+          <img src="assets/time-atlas.webp" alt="TIME" width="1200" height="750">
+        </span>
+        <span class="lab-name">
+          <span class="lab-name-title">Ferrer Lab</span>
+          <span class="lab-name-full">Translational Immunology and Epigenetics Laboratory in Hematological Neoplasms</span>
+        </span>
+      </a>
       <div class="institutions">
         <a href="https://www.carrerasresearch.org/en/"><img src="assets/ijc.svg" alt="Josep Carreras Leukaemia Research Institute" width="593" height="139"></a>
-        <a href="https://www.sjdhospitalbarcelona.org/en"><img src="assets/sjd.svg" alt="Hospital Sant Joan de Déu Barcelona" width="174" height="28"></a>
+        <a href="https://www.irsjd.org/en/"><img src="assets/irsjd.svg" alt="Institut de Recerca Sant Joan de Déu"></a>
       </div>
     </div>
     <nav class="wrap navigation" aria-label="Main navigation">
       <a href="#research">Research</a>
-      <a href="#projects">Projects &amp; funding</a>
+      <a href="#projects">Projects</a>
+      <a href="#grants">Funding</a>
       <a href="#people">People</a>
       <a href="#publications">Publications</a>
       <a href="#collaborations">Collaborations</a>
@@ -30,12 +39,14 @@
     <section class="hero" aria-labelledby="lab-title">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Pediatric Hematological Malignancies · PHeM</p>
-          <h1 id="lab-title">Translational Immunology and Epigenetics Laboratory <em>in Hematological Neoplasms</em></h1>
-          <p class="hero-summary">We study how epigenetic changes and immune responses shape blood cancers, and how these insights can guide new therapies.</p>
-          <p class="hero-affiliation">Based at the SJD Pediatric Cancer Center Barcelona, we are part of the <a href="#collaborations">PHeM program</a>, a collaboration between IJC and SJD.</p>
+          <p class="eyebrow">PHeM · Pediatric Hematologic Malignancies Research Program</p>
+          <h1 id="lab-title"><span class="hero-acronym">TIME</span> – Translational Immunology and Epigenetics Laboratory <em>in Hematological Neoplasms</em></h1>
+          <p class="hero-affiliation">Based at the SJD Pediatric Cancer Center Barcelona, we are part of <a href="https://www.irsjd.org/en/research/47/leukaemia-and-paediatric-haematology-disorders">PHeM</a>, a joint research program of the Josep Carreras Leukaemia Research Institute and the Institut de Recerca Sant Joan de Déu.</p>
         </div>
-        <img class="hero-art" src="assets/time-atlas.webp" alt="Simulated single-cell UMAP with dark burgundy cells spelling TIME among overlapping immune populations" width="1200" height="750">
+        <div class="hero-focus">
+          <h2>Our lab studies</h2>
+          <p>We study how blood cancers evolve, evade immune control, and respond to treatment. Our work connects the biology of malignant cells with the immune environments they inhabit and the therapies used to treat them. We combine experimental immunology, epigenetics, and single-cell and multi-omics profiling to study disease progression, identify potential markers of response and relapse, and understand what makes cellular immunotherapies effective and durable.</p>
+        </div>
       </div>
     </section>
 
@@ -68,19 +79,22 @@
     </nav>
     <section class="section wrap" id="research" aria-labelledby="research-title">
       <h2 id="research-title">Research lines</h2>
-      <p class="intro">How do leukemic cells and the immune system shape one another during treatment and relapse? We bring together experimental hematology, immunology and computational biology to study pediatric blood cancers, with a focus on B-cell acute lymphoblastic leukemia (B-ALL).</p>
       <div class="research-grid research-lines">
-        <article><svg class="section-art" viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+        <article>
+          <svg class="section-art" viewBox="0 0 240 160" aria-hidden="true" focusable="false">
 <path d="M47 108Q38 55 85 36Q144 9 184 50Q224 93 175 125Q113 152 47 108Z" class="art-wash"/>
 <path d="M75 64l42 24 44-31m-44 31 35 25m-35-25-46 24" class="art-detail"/>
 <circle cx="117" cy="88" r="22" class="art-rose art-outline"/><circle cx="117" cy="88" r="10" class="art-nucleus"/>
 <circle cx="75" cy="64" r="13" class="art-teal"/><circle cx="161" cy="57" r="15" class="art-aqua art-outline"/>
 <circle cx="152" cy="113" r="11" class="art-teal"/><circle cx="71" cy="112" r="9" class="art-lilac art-outline"/>
 </svg>
-          <h3>The leukemia–immune ecosystem</h3>
-          <p>We study how leukemic cell states and the surrounding immune environment influence one another from diagnosis through treatment, remission and relapse. We investigate how epigenetic regulation, immune escape and cellular plasticity contribute to treatment resistance, with the goal of identifying biomarkers and vulnerabilities for follow-up.</p>
+          <h3>Deciphering the leukemia and immune ecosystem to identify therapeutic vulnerabilities</h3>
+          <p>We ask how leukemic cells interact with signals from immune cells, stromal cells, and inflammation to shape disease progression and treatment response. By following these relationships through treatment and relapse, we aim to understand how malignant cells adapt, evade immune control, and persist across hematologic malignancies.</p>
+          <p>Single-cell and multi-omics profiles, together with functional studies, help us connect changing leukemia and immune-cell states with treatment outcomes. The goal is to identify biological features that may clarify relapse and immune recovery, improve patient stratification, and reveal therapeutic vulnerabilities.</p>
+          <p class="research-reference"><a href="https://pubmed.ncbi.nlm.nih.gov/33935280/">Myeloid suppressor cells in CLL</a> · <a href="https://doi.org/10.1038/s41375-024-02463-9">Leukemia–T-cell crosstalk</a></p>
         </article>
-        <article><svg class="section-art" viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+        <article>
+          <svg class="section-art" viewBox="0 0 240 160" aria-hidden="true" focusable="false">
 <circle cx="120" cy="80" r="65" class="art-aqua"/>
 <circle cx="83" cy="82" r="33" class="art-teal art-outline"/><circle cx="155" cy="82" r="29" class="art-rose art-outline"/>
 <path d="M79 69Q98 65 97 81Q93 98 78 95Q67 87 79 69ZM150 71Q169 65 167 83Q164 96 150 93Q137 83 150 71Z" class="art-nucleus"/>
@@ -88,85 +102,138 @@
 <path d="M73 40l5 10m-8-6 8 6 3-9m7 0 2 9 7-7" class="art-detail"/>
 <path d="M153 45v8m-4-7 4 7 5-7" class="art-detail"/>
 </svg>
-          <h3>CAR T-cell fitness and persistence</h3>
-          <p>We investigate how epigenetic changes shape CAR T-cell differentiation, exhaustion and persistence, from manufacturing through the response after infusion. Our aim is to understand why some cells retain anti-leukemic activity longer and identify ways to improve the durability of cellular immunotherapy.</p>
+          <h3>Immunoepigenetic regulation of CAR T-cell fitness and persistence</h3>
+          <p>We investigate how epigenetic programs shape CAR T-cell state and function, from cell manufacturing through persistence after infusion. This work addresses a key challenge in cellular therapy: engineered T cells can lose fitness or become exhausted, limiting the durability of their anti-leukemic activity.</p>
+          <p>Our goal is to identify factors that support lasting T-cell function and inform more durable therapies. An important collaborative study, co-authored by Gerardo, showed that DNA methylation patterns in CD19 CAR T cells before infusion were associated with response in B-cell malignancies. His related work on tumor-cell DNA methylation adds a complementary view of how epigenetic state can shape immune-therapy outcomes.</p>
+          <p class="research-reference"><a href="https://pubmed.ncbi.nlm.nih.gov/34581788/">Epigenetic profiling and response to CD19 CAR T-cell therapy in B-cell malignancies</a> · <a href="https://doi.org/10.1038/s41375-024-02419-z">CD155 methylation and immunotherapy response</a></p>
         </article>
-      </div>
-      <div class="research-methods"><svg class="section-art" viewBox="0 0 240 160" aria-hidden="true" focusable="false">
-          <circle cx="120" cy="79" r="68" class="art-aqua"/>
-          <path d="M61 44v80h118" class="art-detail"/>
-          <circle cx="91.3" cy="63.9" r="3" class="art-ink"/>
-          <circle cx="87.4" cy="63.6" r="2.6" class="art-ink"/>
-          <circle cx="100.4" cy="64.4" r="3" class="art-ink"/>
-          <circle cx="107.9" cy="56.5" r="2.6" class="art-ink"/>
-          <circle cx="91.6" cy="58.5" r="3" class="art-ink"/>
-          <circle cx="83.8" cy="61.0" r="2" class="art-ink"/>
-          <circle cx="92.6" cy="63.8" r="2" class="art-ink"/>
-          <circle cx="96.0" cy="74.6" r="2" class="art-ink"/>
-          <circle cx="100.3" cy="52.0" r="2.6" class="art-ink"/>
-          <circle cx="92.7" cy="59.0" r="2.6" class="art-ink"/>
-          <circle cx="85.3" cy="70.3" r="2" class="art-ink"/>
-          <circle cx="88.7" cy="50.1" r="3" class="art-ink"/>
-          <circle cx="93.2" cy="60.8" r="2.6" class="art-ink"/>
-          <circle cx="153.7" cy="55.2" r="3" class="art-rose"/>
-          <circle cx="143.7" cy="50.5" r="2.6" class="art-rose"/>
-          <circle cx="146.5" cy="51.8" r="3" class="art-rose"/>
-          <circle cx="139.2" cy="57.0" r="3" class="art-rose"/>
-          <circle cx="139.9" cy="56.1" r="2" class="art-rose"/>
-          <circle cx="144.8" cy="66.2" r="2.6" class="art-rose"/>
-          <circle cx="156.2" cy="58.3" r="2" class="art-rose"/>
-          <circle cx="158.9" cy="54.9" r="2" class="art-rose"/>
-          <circle cx="135.8" cy="47.0" r="3" class="art-rose"/>
-          <circle cx="156.1" cy="62.6" r="2" class="art-rose"/>
-          <circle cx="166.1" cy="60.2" r="2.6" class="art-rose"/>
-          <circle cx="138.6" cy="50.2" r="3" class="art-rose"/>
-          <circle cx="150.5" cy="60.8" r="3" class="art-rose"/>
-          <circle cx="114.5" cy="101.3" r="2.6" class="art-teal"/>
-          <circle cx="119.1" cy="101.2" r="2" class="art-teal"/>
-          <circle cx="121.1" cy="103.9" r="2.6" class="art-teal"/>
-          <circle cx="132.1" cy="109.7" r="2" class="art-teal"/>
-          <circle cx="108.3" cy="112.3" r="2.6" class="art-teal"/>
-          <circle cx="108.1" cy="107.3" r="2.6" class="art-teal"/>
-          <circle cx="110.0" cy="105.4" r="2.6" class="art-teal"/>
-          <circle cx="100.0" cy="93.1" r="3" class="art-teal"/>
-          <circle cx="123.4" cy="95.9" r="2" class="art-teal"/>
-          <circle cx="125.4" cy="107.1" r="2.6" class="art-teal"/>
-          <circle cx="118.1" cy="100.2" r="2" class="art-teal"/>
-          <circle cx="112.0" cy="111.6" r="2.6" class="art-teal"/>
-          <circle cx="119.7" cy="109.9" r="2" class="art-teal"/>
-          <circle cx="163.8" cy="101.9" r="3" class="art-ink"/>
-          <circle cx="160.8" cy="92.5" r="2" class="art-ink"/>
-          <circle cx="176.7" cy="99.4" r="2" class="art-ink"/>
-          <circle cx="148.2" cy="98.6" r="2.6" class="art-ink"/>
-          <circle cx="161.2" cy="102.0" r="2.6" class="art-ink"/>
-          <circle cx="165.9" cy="97.1" r="2" class="art-ink"/>
-          <circle cx="178.0" cy="100.8" r="2.6" class="art-ink"/>
-          <circle cx="163.7" cy="104.1" r="2" class="art-ink"/>
-          <circle cx="150.6" cy="103.7" r="2.6" class="art-ink"/>
-          <circle cx="164.2" cy="107.4" r="3" class="art-ink"/>
-          <circle cx="155.5" cy="96.0" r="2" class="art-ink"/>
-          <circle cx="163.1" cy="104.0" r="3" class="art-ink"/>
-          <circle cx="168.6" cy="101.9" r="2.6" class="art-ink"/>
-        </svg>
-        <div><h3>Single-cell and multi-omics</h3>
-        <p>Across both lines, we integrate single-cell transcriptomics, DNA methylation, chromatin accessibility, proteomics and immune profiling. We use computational analyses to identify candidate mechanisms and follow up with experimental studies.</p></div>
+        <article>
+          <svg class="section-art" viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+            <circle cx="120" cy="80" r="67" class="art-aqua"/>
+            <path d="M61 116V48m0 68h118" class="art-detail"/>
+            <circle cx="87" cy="65" r="11" class="art-teal art-outline"/>
+            <circle cx="111" cy="58" r="7" class="art-rose"/>
+            <circle cx="147" cy="70" r="13" class="art-paper art-outline"/>
+            <circle cx="99" cy="99" r="9" class="art-lilac art-outline"/>
+            <circle cx="151" cy="104" r="8" class="art-rose"/>
+            <path d="M78 48l9 8m22-13v8m39 5-1 8M89 97l7-3m47 19 8-7" class="art-line"/>
+          </svg>
+          <h3>Single-cell and multi-omics profiling</h3>
+          <p>We use single-cell and multi-omics approaches to resolve the epigenetic, transcriptional, and cellular changes that accompany disease progression and treatment. These profiles help connect cell states and molecular features with clinical course and response across hematologic malignancies.</p>
+          <p>Recent work includes single-cell DNA methylation analysis of the transition from myelodysplastic syndromes to acute myeloid leukemia, identifying epigenetic pathways associated with disease transformation.</p>
+          <p class="research-reference"><a href="https://pubmed.ncbi.nlm.nih.gov/42386909/">Single-cell DNA methylation in MDS-to-AML transformation</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/38300528/">Single-cell multi-omics in MDS treatment response</a></p>
+        </article>
+        <article>
+          <svg class="section-art" viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+            <circle cx="120" cy="80" r="67" class="art-lilac"/>
+            <path d="M81 66l39 34 39-34M81 66l78 0" class="art-line"/>
+            <circle cx="81" cy="66" r="17" class="art-teal art-outline"/>
+            <circle cx="159" cy="66" r="17" class="art-rose art-outline"/>
+            <circle cx="120" cy="101" r="19" class="art-paper art-outline"/>
+            <path d="M74 66h14m64 0h14m-39 26v18" class="art-detail"/>
+          </svg>
+          <h3>Collaborative translational research</h3>
+          <p>We work with a broad network of clinical and research collaborators on projects spanning leukemia and other hematologic malignancies, immunology, and epigenetics. Bringing complementary expertise together around shared questions is central to how we do research.</p>
+          <p>These collaborations connect mechanistic studies and molecular profiling with patient cohorts and translational research. Gerardo’s collaborations also extend beyond cancer research: he co-authored <a href="https://pubmed.ncbi.nlm.nih.gov/40997805/">The multiomics blueprint of the individual with the most extreme lifespan</a>, a multi-omics study of a supercentenarian.</p>
+        </article>
       </div>
     </section>
 
     <section class="section tinted" id="projects" aria-labelledby="projects-title">
       <div class="wrap">
         <h2 id="projects-title">Ongoing projects</h2>
-        <div class="people-grid">
-          <article><h3>Epigenetic regulation in pediatric B-ALL</h3><p>We are studying how the chromatin regulator SETD6 influences leukemic cell states and B-cell development.</p></article>
-          <article><h3>CAR T-cell function over time</h3><p>We are examining how epigenetic changes relate to CAR T-cell function, persistence and exhaustion in pediatric B-ALL.</p></article>
-          <article><h3>Immune recovery and relapse</h3><p>We are investigating how immune recovery after treatment relates to relapse in pediatric B-ALL.</p></article>
+        <div class="project-grid">
+          <article><h3>Epigenetic regulation in pediatric B-ALL</h3><p>We are investigating how DNA methylation regulates the chromatin modifier SETD6 and how SETD6 shapes leukemic cell states. The project combines patient cohort analysis and functional studies to examine its role in leukemia progression and normal B-cell differentiation.</p></article>
+          <article><h3>Refinement of Epigenetic Factors to Improve CAR T Cell Therapeutic Efficacy</h3><p>Supported by the Deutsche José Carreras Leukämie-Stiftung (AJT-PRJ2301104), this project investigates how epigenetic factors shape CAR T-cell function and therapeutic response. It aims to identify ways to improve CAR T-cell efficacy and reduce exhaustion.</p></article>
         </div>
-        <div class="funding-note" id="grants">
-          <h3>Grants and funding</h3>
-          <p>Selected project support includes the José Carreras Leukämie-Stiftung, the CLL Global Research Foundation and the Pla Estratègic de Recerca i Innovació en Salut (PERIS).</p>
-          <p>For current funded training opportunities, <a href="#contact">contact the lab</a>.</p>
-        </div>
+        <p class="project-collaboration">We also work with national and international collaborators on leukemia biology, epigenetics, and cellular immunotherapy. We welcome new collaborations and research ideas. <a href="#contact">Get in touch</a>.</p>
       </div>
+    </section>
+
+    <section class="section wrap" id="grants" aria-labelledby="grants-title">
+      <h2 id="grants-title">Grants and funding</h2>
+      <p class="intro">We thank the foundations, public agencies, and research programs whose support makes this work possible.</p>
+      <!-- Each funding card records the award or project, the year, and Gerardo Ferrer's role. -->
+      <ul class="award-grid">
+        <li>
+          <img src="assets/funders/generalitat.png" alt="" loading="lazy">
+          <p class="award-funder">Generalitat de Catalunya · Departament de Salut</p>
+          <h3>Pla estratègic de recerca i innovació en salut (PERIS)</h3>
+          <p>Research on immune recovery and relapse in pediatric B-cell acute lymphoblastic leukemia.</p>
+        </li>
+        <li>
+          <img src="assets/funders/carreras-de.png" alt="" loading="lazy">
+          <p class="award-funder">Deutsche José Carreras Leukämie-Stiftung</p>
+          <h3>Refinement of Epigenetic Factors to Improve CAR T Cell Therapeutic Efficacy</h3>
+          <p class="award-meta">2025–present · Principal investigator · AJT-PRJ2301104</p>
+          <a href="https://www.carrerasresearch.org/en/directory/gerardo-ferrer-980">Institutional grant record</a>
+        </li>
+        <li>
+          <img src="assets/funders/cllgrf.png" alt="" loading="lazy">
+          <p class="award-funder">CLL Global Research Foundation</p>
+          <h3>Gene Expression Regulation Study Mediated by the RNA-Binding Protein Musashi2 and the RNA Methyladenosine Transferase 3, as Therapeutic Targets in Chronic Lymphocytic Leukemia</h3>
+          <p class="award-meta">2025–present · Principal investigator · AJT-PRJ2401313</p>
+          <a href="https://www.carrerasresearch.org/es/directorio/gerardo-ferrer-980">Institutional grant record</a>
+        </li>
+        <li>
+          <img src="assets/funders/isciii.svg" alt="" loading="lazy">
+          <p class="award-funder">Instituto de Salud Carlos III</p>
+          <h3>Miguel Servet research contract</h3>
+          <p>Acción Estratégica en Salud 2024.</p>
+          <p class="award-meta">Awarded 2024 · Contract recipient · CP24/00054</p>
+          <a href="https://igtp.cat/en/news/577/iis-igtp-secures-over-6-5-million-through-the-accion-estrategica-en-salud-2024">Award announcement</a>
+        </li>
+        <li>
+          <img src="assets/funders/aecc.svg" alt="" loading="lazy">
+          <p class="award-funder">Asociación Española Contra el Cáncer</p>
+          <h3>Ayuda Investigador AECC</h3>
+          <p>Revolutionizing Precision Medicine in Leukemia Patients.</p>
+          <p class="award-meta">2023–2026 · Investigador AECC · INVES234765FERR</p>
+          <a href="https://www.contraelcancer.es/es/investigacion/proyectos-aecc/revolucionando-medicina-precision-pacientes-con-leucemia">Funder project record</a>
+        </li>
+        <li>
+          <img src="assets/funders/caixa.jpg" alt="" loading="lazy">
+          <p class="award-funder">Fundació “la Caixa” · CaixaResearch Health Research Call</p>
+          <h3>Somatic mutations and clonal hematopoiesis as predictors and drivers of heart failure progression (MyoClonal)</h3>
+          <p class="award-meta">2022 award · Research consortium collaborator · HR22-00732</p>
+          <a href="https://caixaresearch.org/en/caixaresearch-health-call-results-2022">Funder results</a>
+        </li>
+        <li>
+          <img src="assets/funders/aei.svg" alt="" loading="lazy">
+          <p class="award-funder">Agencia Estatal de Investigación · Proyectos I+D+i Pruebas de Concepto 2022</p>
+          <h3>Study of validation and valorisation to the market of EPICART, a signature for predicting the response to CAR T-cell therapy (EPICART2M)</h3>
+          <p class="award-meta">2022–2024 · Collaborator · PDC2022-133476-I00</p>
+        </li>
+        <li>
+          <img class="award-logo-reversed" src="assets/funders/marato.svg" alt="" loading="lazy">
+          <p class="award-funder">Fundació La Marató de TV3 i Catalunya Ràdio</p>
+          <h3>Genetic and epigenetic basis of the pediatric inflammatory syndrome associated with COVID-19</h3>
+          <p>Collaborative research into the factors underlying multisystem inflammatory syndrome in children (MIS-C).</p>
+          <p class="award-meta">2021 award · Gerardo led the epigenetic research component</p>
+          <a href="https://www.carrerasresearch.org/es/noticias/la-marato-de-tv3-financia-un-proyecto-para-determinar-la-base-genetica-y-epigenetica-del-sindrome-inflamatorio-pediatrico-producido-por-la-covid-19">Award announcement</a>
+        </li>
+        <li>
+          <img src="assets/funders/european-commission.svg" alt="" loading="lazy">
+          <p class="award-funder">European Commission · Horizon 2020</p>
+          <h3>Marie Skłodowska-Curie Actions Individual Fellowship</h3>
+          <p>Senescence as a key factor in leukemogenesis and bone marrow homeostasis in aging (SENAGE).</p>
+          <p class="award-meta">2021–2023 project period · Marie Skłodowska-Curie fellow · 896403</p>
+          <a href="https://cordis.europa.eu/project/id/896403">Funder project record</a>
+        </li>
+        <li>
+          <img class="award-logo-reversed" src="assets/funders/agaur.svg" alt="" loading="lazy">
+          <p class="award-funder">Agència de Gestió d’Ajuts Universitaris i de Recerca (AGAUR)</p>
+          <h3>Beatriu de Pinós postdoctoral fellowship</h3>
+          <p class="award-meta">2019–2021 fellowship period · Fellowship recipient</p>
+        </li>
+        <li>
+          <p class="award-funder">National Institutes of Health · National Cancer Institute</p>
+          <h3>NIH Research Project Grant (R01)</h3>
+          <p>Th17 generation, action and therapeutic relevance in chronic lymphocytic leukemia.</p>
+          <p class="award-meta">2020–2024 project period · Collaborator · R01CA238523</p>
+          <a href="https://reporter.nih.gov/project-details/10735876">NIH RePORTER grant record</a>
+        </li>
+      </ul>
     </section>
 
     <section class="section tinted" id="people" aria-labelledby="people-title">
@@ -180,14 +247,14 @@
           <p>Gerardo Ferrer leads the lab’s research on how leukemic cells and their immune environment shape disease progression and response to therapy. His work spans leukemia immunology, cancer epigenetics and translational hematology, with a focus on pediatric B-ALL and cellular immunotherapy.</p>
           <p>He earned his PhD at the University of Barcelona, training at Hospital Clínic–IDIBAPS. His doctoral research examined how autoimmune cytopenias affect the clinical interpretation of chronic lymphocytic leukemia (CLL). At the Feinstein Institutes for Medical Research in New York, he developed a research line on tumor–immune interactions in CLL, including how myeloid-derived suppressor cells regulate T-cell function.</p>
           <p>At the Josep Carreras Leukaemia Research Institute, he extended this work to the epigenetic regulation of immunotherapy response. His research has examined DNA methylation and immune-target expression in multiple myeloma, pediatric inflammatory disease and single-cell profiling in myeloid malignancies. He has held a Marie Skłodowska-Curie fellowship and received AECC Investigador and Miguel Servet awards. He also teaches at the University of Vic and supervises trainees in experimental and computational research.</p>
-          <ul class="links"><li><a href="https://www.carrerasresearch.org/en/directory/gerardo-ferrer-980">IJC profile</a></li><li><a href="https://www.linkedin.com/in/gerardo-ferrer-15371115/">LinkedIn</a></li></ul>
+          <ul class="links"><li><a href="https://www.carrerasresearch.org/en/directory/gerardo-ferrer-980">Josep Carreras Institute profile</a></li><li><a href="mailto:gferrer@carrerasresearch.org">Work email</a></li><li><a href="https://www.linkedin.com/in/gerardo-ferrer-15371115/">LinkedIn</a></li></ul>
           </div>
         </article>
         <!-- Duplicate an article to add another team member. -->
         <div class="people-grid">
           <article><div class="portrait"><img src="assets/yoana.png" alt="Yoana Veselinova" width="500" height="500"></div><h3>Yoana Veselinova</h3><p>PhD student / Experimental research</p><ul class="links"><li><a href="mailto:yveselinova@carrerasresearch.org">Work email</a></li><li><a href="https://es.linkedin.com/in/yoana-ves/es">LinkedIn</a></li></ul></article>
-          <article><div class="portrait"><img src="assets/karim.png" alt="Karim Yassine" width="436" height="356"></div><h3>Karim Yassine</h3><p>PhD student / Lead bioinformatician</p><a href="mailto:kyassine@carrerasresearch.org">Work email</a></article>
-          <article><div class="portrait"><img src="assets/susana.jpeg" alt="Susana Villa Laschuetza" width="1077" height="851"></div><h3>Susana Villa Laschuetza</h3><p>PhD student / Bioinformatics</p></article>
+          <article><div class="portrait"><img src="assets/karim.png" alt="Karim Yassine" width="436" height="356"></div><h3>Karim Yassine</h3><p>PhD student / Lead bioinformatician</p><ul class="links"><li><a href="mailto:kyassine@carrerasresearch.org">Work email</a></li><li><a href="https://www.linkedin.com/in/karimyassine/">LinkedIn</a></li></ul></article>
+          <article><div class="portrait"><img src="assets/susana.jpeg" alt="Susana Villa Laschuetza" width="1077" height="851"></div><h3>Susana Villa Laschuetza</h3><p>PhD student / Bioinformatics</p><ul class="links"><li><a href="mailto:susana.villa@sjd.es">Work email</a></li><li><a href="https://www.linkedin.com/in/susana-villa-laschuetza/">LinkedIn</a></li></ul></article>
         </div>
         <div class="alumni"><h3>Alumni</h3><p><strong>Laia López García</strong> · Former bachelor’s thesis student (TFG) · <a href="https://es.linkedin.com/in/laialopezgarcia01">LinkedIn</a></p></div>
       </div>
@@ -195,22 +262,23 @@
 
     <section class="section wrap" id="publications" aria-labelledby="publications-title">
       <h2 id="publications-title">Selected publications</h2>
-      <p class="intro">Recent work by Gerardo Ferrer and co-authors across leukemia biology, cancer epigenetics, and immunotherapy.</p>
       <!-- Duplicate a list item and update the year, journal, title, and DOI or PubMed link. -->
       <ul class="publications">
+        <li><time datetime="2026">2026</time><div><a href="https://pubmed.ncbi.nlm.nih.gov/42024465/">DNA methylation-based classification of hematolymphoid neoplasms</a><p>Saksena et al. · <cite>Blood Advances</cite> · Collaborative study</p></div></li>
         <li><time datetime="2026">2026</time><div><a href="https://pubmed.ncbi.nlm.nih.gov/42386909/">Single-cell DNA methylation analysis uncovers epigenetic pathways in the transformation of MDS to AML</a><p>Bueno-Costa et al. · <cite>Leukemia</cite></p></div></li>
-        <li><time datetime="2025">2025</time><div><a href="https://pubmed.ncbi.nlm.nih.gov/41009342/">Age-Driven Genetic and Epigenetic Heterogeneity in B-ALL</a><p>Veselinova, Esteller &amp; Ferrer · <cite>International Journal of Molecular Sciences</cite></p></div></li>
-        <li><time datetime="2025">2025</time><div><a href="https://doi.org/10.1038/s41375-024-02463-9">CLL crosstalk with naïve T cells enhances the differentiation of IL-22-producing T cells and CLL B-cell survival</a><p>Ferrer et al. · <cite>Leukemia</cite></p></div></li>
-        <li><time datetime="2024">2024</time><div><a href="https://doi.org/10.1038/s41375-024-02419-z">PVR (CD155) epigenetic status mediates immunotherapy response in multiple myeloma</a><p>Martinez-Verbo et al. · <cite>Leukemia</cite></p></div></li>
-        <li><time datetime="2024">2024</time><div><a href="https://pubmed.ncbi.nlm.nih.gov/38300528/">Single-cell Multiomics Analysis of Myelodysplastic Syndromes and Clinical Response to Hypomethylating Therapy</a><p>Campillo-Marcos et al. · <cite>Clinical Cancer Research</cite></p></div></li>
-        <li><time datetime="2022">2022</time><div><a href="https://pubmed.ncbi.nlm.nih.gov/35438170/">Biological and Molecular Factors Predicting Response to Adoptive Cell Therapies in Cancer</a><p>Ferrer, Álvarez-Errico &amp; Esteller · <cite>Journal of the National Cancer Institute</cite></p></div></li>
+        <li><time datetime="2025">2025</time><div><a href="https://doi.org/10.1038/s41375-024-02463-9">CLL crosstalk with naïve T cells enhances the differentiation of IL-22-producing T cells and CLL B-cell survival</a><p>Ferrer et al. · <cite>Leukemia</cite> · First and corresponding author</p></div></li>
+        <li><time datetime="2024">2024</time><div><a href="https://doi.org/10.1038/s41375-024-02419-z">PVR (CD155) epigenetic status mediates immunotherapy response in multiple myeloma</a><p>Martinez-Verbo et al. · <cite>Leukemia</cite> · Co-corresponding author</p></div></li>
+        <li><time datetime="2024">2024</time><div><a href="https://pubmed.ncbi.nlm.nih.gov/38300528/">Single-cell Multiomics Analysis of Myelodysplastic Syndromes and Clinical Response to Hypomethylating Therapy</a><p>Campillo-Marcos et al. · <cite>Cancer Research Communications</cite></p></div></li>
+        <li><time datetime="2022">2022</time><div><a href="https://pubmed.ncbi.nlm.nih.gov/34581788/">Epigenetic Profiling and Response to CD19 Chimeric Antigen Receptor T-Cell Therapy in B-Cell Malignancies</a><p>Garcia-Prieto et al. · <cite>Journal of the National Cancer Institute</cite> · Collaborative study</p></div></li>
+        <li><time datetime="2021">2021</time><div><a href="https://pubmed.ncbi.nlm.nih.gov/33935280/">Myeloid-derived suppressor cell subtypes differentially influence T-cell function, T-helper subset differentiation, and clinical course in CLL</a><p>Ferrer et al. · <cite>Leukemia</cite> · First author</p></div></li>
+        <li><time datetime="2021">2021</time><div><a href="https://pubmed.ncbi.nlm.nih.gov/33767698/">A Detailed Analysis of Parameters Supporting the Engraftment and Growth of Chronic Lymphocytic Leukemia Cells in Immune-Deficient Mice</a><p>Patten, Ferrer et al. · <cite>Frontiers in Immunology</cite> · Co-first author</p></div></li>
       </ul>
     </section>
 
     <section class="section tinted" id="collaborations" aria-labelledby="collaborations-title">
       <div class="wrap">
         <h2 id="collaborations-title">Collaborations</h2>
-        <p class="intro">Our lab is part of the Pediatric Hematological Malignancies (PHeM) program, a collaboration between the Josep Carreras Leukaemia Research Institute (IJC) and Hospital Sant Joan de Déu Barcelona (SJD). We work with colleagues across the program, IJC, and the SJD Pediatric Cancer Center Barcelona.</p>
+        <p class="intro">Our lab is part of the <a href="https://www.irsjd.org/en/research/47/leukaemia-and-paediatric-haematology-disorders">Pediatric Hematologic Malignancies Research Program (PHeM)</a>, a collaboration between the Josep Carreras Leukaemia Research Institute and the Institut de Recerca Sant Joan de Déu. We work with colleagues across the program and at the SJD Pediatric Cancer Center Barcelona.</p>
         <div class="people-grid collaborator-grid">
           <article><h3>Dr. Aleix Noguera-Castells</h3><p>Postdoctoral collaborator in cancer epigenetics and single-cell studies.</p></article>
           <article><h3>Prof. Wolfgang Wagner</h3><p>Director, Institute for Stem Cell Biology, RWTH Aachen University Medical School. His research spans epigenetic regulation in blood cell development, aging, and malignant transformation.</p><a href="https://www.ukaachen.de/en/clinics-institutes/division-of-stem-cell-biology/institute/division-of-stem-cell-biology-and-cellular-engineering/team/biography-of-prof-wolfgang-wagner-md-phd-1/">RWTH Aachen profile</a></article>
@@ -218,9 +286,10 @@
         <h3 class="institutions-title">Institutions and research networks</h3>
         <ul class="institution-grid">
           <li><a href="https://www.sjdhospitalbarcelona.org/en"><img src="assets/sjd.svg" alt="Hospital Sant Joan de Déu Barcelona" width="174" height="28"></a></li>
+          <li><a href="https://www.irsjd.org/en/"><img src="assets/irsjd.svg" alt="Institut de Recerca Sant Joan de Déu" loading="lazy"></a></li>
           <li><a href="https://www.carrerasresearch.org/en/"><img src="assets/ijc.svg" alt="Josep Carreras Leukaemia Research Institute" width="593" height="139"></a></li>
           <li><a href="https://web.ub.edu/en/"><img src="assets/ub.png" alt="Universitat de Barcelona" width="962" height="224"></a></li>
-          <li><img src="assets/igtp.png" alt="Germans Trias i Pujol Research Institute" loading="lazy"></li>
+          <li><a href="https://igtp.cat/en/"><img src="assets/igtp.svg" alt="Germans Trias i Pujol Research Institute" loading="lazy"></a></li>
           <li><img src="assets/rwth.png" alt="University Hospital RWTH Aachen" loading="lazy"></li>
           <li><img src="assets/reallnet.png" alt="ReALLNet" loading="lazy"></li>
           <li><img src="assets/ciberonc.png" alt="CIBERONC" loading="lazy"></li>
@@ -229,6 +298,13 @@
           <li><img src="assets/vall-hebron.png" alt="Vall d’Hebron" loading="lazy"></li>
           <li><img src="assets/la-paz.png" alt="Hospital Universitario La Paz" loading="lazy"></li>
           <li><img src="assets/12-octubre.png" alt="Hospital Universitario 12 de Octubre" loading="lazy"></li>
+          <li><img src="assets/collaborations/germans-hospital.png" alt="Hospital Germans Trias i Pujol" loading="lazy"></li>
+          <li><img src="assets/collaborations/immuno-oncology.png" alt="Josep Carreras Leukaemia Research Institute Immuno-Oncology Working Group" loading="lazy"></li>
+          <li><img src="assets/collaborations/dana-farber.png" alt="Dana-Farber Cancer Institute" loading="lazy"></li>
+          <li><img src="assets/collaborations/feinstein.png" alt="Feinstein Institutes for Medical Research" loading="lazy"></li>
+          <li><img src="assets/collaborations/pasteur-montevideo.png" alt="Institut Pasteur de Montevideo" loading="lazy"></li>
+          <li><img src="assets/collaborations/leipzig.png" alt="Universität Leipzig" loading="lazy"></li>
+          <li><img src="assets/collaborations/muenster.png" alt="Universität Münster" loading="lazy"></li>
         </ul>
       </div>
     </section>
